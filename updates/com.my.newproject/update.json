@@ -1,9 +1,9 @@
 {
   "versionCode": 2,
-  "versionName": "1.0.1",
-  "title": "Update test",
-  "message": "message for update test",
+  "versionName": "1.0",
+  "title": "Test Title",
+  "message": "test message",
   "force": false,
   "icon": "download",
-  "updatedAt": 1796149425001
+  "updatedAt": 1796307809970
 }
