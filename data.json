@@ -1,0 +1,443 @@
+{
+  "site": {
+    "dev": "Minimalist +",
+    "heroArt": true,
+    "orderUrl": "https://t.me/kira_desu92i"
+  },
+  "imgBase": "shots/",
+  "text": {
+    "en": {
+      "heroTitle": "Discover {dev} apps",
+      "heroSub": "Light, fast tools — no ads"
+    },
+    "ar": {
+      "heroTitle": "اكتشف تطبيقات {dev}",
+      "heroSub": "أدوات خفيفة وسريعة — بدون إعلانات"
+    }
+  },
+  "cats": {
+    "religion": {
+      "en": "Religion",
+      "ar": "دين"
+    },
+    "tools": {
+      "en": "Tools",
+      "ar": "أدوات"
+    },
+    "soon": {
+      "en": "Soon",
+      "ar": "قريباً"
+    }
+  },
+  "defaults": {
+    "size": "1 MB",
+    "ver": "1.0",
+    "upd": "Nov 2026",
+    "plat": {
+      "en": "Web app",
+      "ar": "تطبيق ويب"
+    },
+    "req": {
+      "en": "Any modern browser",
+      "ar": "أي متصفح حديث"
+    },
+    "stack": "HTML · CSS · JavaScript",
+    "langs": {
+      "en": "Arabic",
+      "ar": "العربية"
+    }
+  },
+  "appTemplate": {
+    "id": "",
+    "name": {
+      "en": "",
+      "ar": ""
+    },
+    "cat": "tools",
+    "soon": false,
+    "size": "1 MB",
+    "ver": "1.0",
+    "upd": "Dec 2026",
+    "url": "",
+    "apk": "",
+    "icon": "",
+    "desc": {
+      "en": "",
+      "ar": ""
+    },
+    "tags": [],
+    "shots": [],
+    "plat": {
+      "en": "Web app",
+      "ar": "تطبيق ويب"
+    },
+    "req": {
+      "en": "Any modern browser",
+      "ar": "أي متصفح حديث"
+    },
+    "stack": "HTML · CSS · JavaScript",
+    "langs": {
+      "en": "Arabic",
+      "ar": "العربية"
+    },
+    "featured": false
+  },
+  "apps": [
+    {
+      "id": "app-1",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Web app",
+        "ar": "تطبيق ويب"
+      },
+      "req": {
+        "en": "Any modern browser",
+        "ar": "أي متصفح حديث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-2",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Web app",
+        "ar": "تطبيق ويب"
+      },
+      "req": {
+        "en": "Any modern browser",
+        "ar": "أي متصفح حديث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-3",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Web app",
+        "ar": "تطبيق ويب"
+      },
+      "req": {
+        "en": "Any modern browser",
+        "ar": "أي متصفح حديث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-4",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Web app",
+        "ar": "تطبيق ويب"
+      },
+      "req": {
+        "en": "Any modern browser",
+        "ar": "أي متصفح حديث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-5",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Web app",
+        "ar": "تطبيق ويب"
+      },
+      "req": {
+        "en": "Any modern browser",
+        "ar": "أي متصفح حديث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-6",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Web app",
+        "ar": "تطبيق ويب"
+      },
+      "req": {
+        "en": "Any modern browser",
+        "ar": "أي متصفح حديث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    }
+  ],
+  "safe": [
+    {
+      "en": [
+        "No data shared",
+        "This app doesn't share data with third parties"
+      ],
+      "ar": [
+        "لا تتم مشاركة البيانات",
+        "لا يشارك التطبيق بيانات مع جهات خارجية"
+      ]
+    },
+    {
+      "en": [
+        "No data collected",
+        "No personal data is collected"
+      ],
+      "ar": [
+        "لا تُجمع بيانات",
+        "لا يتم جمع أي بيانات شخصية"
+      ]
+    },
+    {
+      "en": [
+        "No ads",
+        "Free of ads and tracking"
+      ],
+      "ar": [
+        "بدون إعلانات",
+        "خالٍ من الإعلانات والتتبّع"
+      ]
+    }
+  ],
+  "donate": [
+    {
+      "name": "RedotPay",
+      "label": {
+        "en": "ID",
+        "ar": "المعرّف"
+      },
+      "value": "1783993495",
+      "path": "M3 6h18v12H3zM3 10h18"
+    },
+    {
+      "name": "PayPal",
+      "label": {
+        "en": "Email",
+        "ar": "البريد"
+      },
+      "value": "Billelabdiche92@gmail.com",
+      "path": "M7 20l2-14h6a4 4 0 010 8H10"
+    },
+    {
+      "name": {
+        "en": "BaridiMob",
+        "ar": "بريدي موب"
+      },
+      "label": {
+        "en": "RIP",
+        "ar": "RIP"
+      },
+      "value": "00799999002279035770",
+      "path": "M4 10l8-6 8 6M6 10v8M10 10v8M14 10v8M18 10v8M3 20h18"
+    }
+  ],
+  "contact": [
+    {
+      "n": {
+        "en": "Email",
+        "ar": "البريد الإلكتروني"
+      },
+      "v": "billel*******@gmail.com",
+      "h": "mailto:billelabdiche92@gmail.com",
+      "p": "M4 6h16v12H4zM4 7l8 6 8-6"
+    },
+    {
+      "n": "Discord",
+      "v": {
+        "en": "Join the server",
+        "ar": "انضم إلى السيرفر"
+      },
+      "h": "https://discord.gg/SwDpfzqU4K",
+      "p": "M7 6.500c3-1.300 7-1.300 10 0 1.500 2.500 2.200 5.500 2 9-1.200 1-2.500 1.600-4 2l-1-1.700M7 6.500C5.500 9 4.800 12 5 15.500c1.200 1 2.500 1.600 4 2l1-1.700"
+    },
+    {
+      "n": "Telegram",
+      "v": {
+        "en": "Message us",
+        "ar": "راسلنا"
+      },
+      "h": "https://t.me/kira_desu92i",
+      "p": "M21 4L3 11l5.500 2L10 19l3-3.500L17.500 19zM8.500 13L21 4"
+    },
+    {
+      "n": "WhatsApp",
+      "v": {
+        "en": "Chat with us",
+        "ar": "تحدّث معنا"
+      },
+      "h": "https://wa.me/qr/SWRUOYDR2XA6J1",
+      "p": "M4 20l1.300-4.200A8 8 0 118.200 18.800z"
+    }
+  ],
+  "services": [
+    {
+      "n": {
+        "en": "Personal page design",
+        "ar": "تصميم صفحات شخصية"
+      },
+      "p": "M3 5h18v14H3zM3 9h18"
+    },
+    {
+      "n": {
+        "en": "Game top-ups & gift cards",
+        "ar": "شحن الألعاب وبطاقات الهدايا"
+      },
+      "p": "M6 8h12a3 3 0 013 3v3a3 3 0 01-5 2l-1-1H9l-1 1a3 3 0 01-5-2v-3a3 3 0 013-3zM8 11v3M6.500 12.500h3"
+    },
+    {
+      "n": {
+        "en": "Genshin Impact maps farming",
+        "ar": "فارمنج خرائط Genshin Impact"
+      },
+      "p": "M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4z"
+    },
+    {
+      "n": {
+        "en": "AliExpress shopping",
+        "ar": "التسوق من AliExpress"
+      },
+      "p": "M5 8h14l-1 12H6zM9 8a3 3 0 016 0"
+    },
+    {
+      "n": {
+        "en": "VISA & virtual cards",
+        "ar": "طلبات VISA والبطاقات الافتراضية"
+      },
+      "p": "M3 6h18v12H3zM3 10h18"
+    },
+    {
+      "n": {
+        "en": "US Google account",
+        "ar": "حساب Google أمريكي"
+      },
+      "p": "M12 4a4 4 0 100 8 4 4 0 000-8zM4 21c0-4 4-6 8-6s8 2 8 6"
+    }
+  ]
+}
