@@ -164,7 +164,14 @@ html.day .plus{stroke:var(--blue)}
 .stats .tag{color:var(--text-2)}
 .shots{display:flex;gap:8px;overflow-x:auto;padding:16px 16px 0;scrollbar-width:none}
 .shot{flex:none;width:120px;height:210px;border-radius:16px;overflow:hidden;background:var(--surface-2);border:1px solid var(--line)}
+.shot{cursor:pointer}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
+.lb{position:fixed;inset:0;z-index:70;background:#000;display:flex;align-items:center;justify-content:center;animation:fade .2s}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.lb .ibtn{position:absolute;top:50%;margin-top:-23px;background:var(--surface-3)}
+.lb .lb-p{inset-inline-start:12px}.lb .lb-n{inset-inline-end:12px}
+.lb .lb-x{top:calc(16px + env(safe-area-inset-top));margin-top:0;inset-inline-end:12px}
+.lb .lb-c{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom));inset-inline:0;text-align:center;color:#fff;direction:ltr}
 .card{display:block;width:calc(100% - 32px);margin:16px 16px 0;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:24px}
 .card:active{border-color:var(--line-strong)}
 .card-h{display:flex;align-items:center;justify-content:space-between;color:var(--text-2)}
@@ -306,12 +313,14 @@ html.day .plus{stroke:var(--blue)}
   <div class="label" data-i="settings"></div>
   <div class="list"><div class="item"><span class="name" data-i="theme"></span><button class="sw" id="themeSw" role="switch" aria-checked="true" data-al="theme"></button></div>
     <div class="item"><span class="name" data-i="language"></span><div class="group in" id="langs"><button data-l="en">EN</button><button data-l="ar">العربية</button></div></div></div>
-  <div class="label" data-i="support"></div>
-  <div class="list" id="don"></div>
   <div class="label" data-i="contact"></div>
   <div class="list" id="contact"></div>
+  <div class="label" data-i="support"></div>
+  <div class="list" id="don"></div>
   <div class="label" id="svcHead" data-i="services"></div>
   <div class="list" id="svc"></div>
+  <div class="label" data-i="legal"></div>
+  <div class="list" id="legal"></div>
 </aside>
 
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-hidden="true">
@@ -321,6 +330,13 @@ html.day .plus{stroke:var(--blue)}
   <div class="list" id="kv"></div>
 </aside>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" hidden>
+  <button class="ibtn lb-x" id="lbX" data-al="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="ibtn lb-p" id="lbP" data-al="prev"><svg class="flip" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <img id="lbImg" alt="">
+  <button class="ibtn lb-n" id="lbN" data-al="next"><svg class="flip" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  <div class="lb-c data" id="lbC"></div>
+</div>
 <div class="snack" id="snack" role="status" hidden></div>
 
 <script>
@@ -333,7 +349,7 @@ var T = {
     noAds: "No ads", noIap: "No in-app purchases", open: "Open app", copyLink: "Copy link", copied: "Copied", copy: "Copy",
     sVer: "Version", sSize: "Size", sAge: "Age", age: "3+", about: "About this app", more: "More from {dev}", safety: "Data safety",
     safeNote: "Privacy practices may vary. This information was provided by the developer.",
-    searchPh: "Search Minimalist +", all: "All", none: "No matching apps.", soon: "Soon", comingSoon: "Coming soon", download: "Download", back: "Back", close: "Close", settings: "Settings", menuOpen: "Open menu", menuClose: "Close menu",
+    searchPh: "Search Minimalist +", all: "All", none: "No matching apps.", soon: "Soon", comingSoon: "Coming soon", download: "Download", privacy: "Privacy policy", legal: "Legal", prev: "Previous", next: "Next", back: "Back", close: "Close", settings: "Settings", menuOpen: "Open menu", menuClose: "Close menu",
     tech: "Technical info", techVer: "Version", techUpd: "Last updated", techSize: "Size", techPlat: "Platform", techReq: "Requires", techStack: "Built with", techLang: "Languages",
     theme: "Dark mode", language: "Language", support: "Support us", contact: "Contact", services: "More online services"
   },
@@ -343,7 +359,7 @@ var T = {
     noAds: "بدون إعلانات", noIap: "بدون مشتريات داخلية", open: "فتح التطبيق", copyLink: "نسخ الرابط", copied: "تم النسخ", copy: "نسخ",
     sVer: "الإصدار", sSize: "الحجم", sAge: "العمر", age: "3+", about: "لمحة عن هذا التطبيق", more: "المزيد من {dev}", safety: "أمان البيانات",
     safeNote: "قد تختلف ممارسات الخصوصية. هذه المعلومات مقدَّمة من المطوّر.",
-    searchPh: "ابحث في Minimalist +", all: "الكل", none: "لا توجد تطبيقات مطابقة.", soon: "قريباً", comingSoon: "قريباً", download: "تحميل", back: "رجوع", close: "إغلاق", settings: "الإعدادات", menuOpen: "فتح القائمة", menuClose: "إغلاق القائمة",
+    searchPh: "ابحث في Minimalist +", all: "الكل", none: "لا توجد تطبيقات مطابقة.", soon: "قريباً", comingSoon: "قريباً", download: "تحميل", privacy: "سياسة الخصوصية", legal: "قانوني", prev: "السابق", next: "التالي", back: "رجوع", close: "إغلاق", settings: "الإعدادات", menuOpen: "فتح القائمة", menuClose: "إغلاق القائمة",
     tech: "معلومات تقنية", techVer: "الإصدار", techUpd: "آخر تحديث", techSize: "الحجم", techPlat: "المنصّة", techReq: "المتطلبات", techStack: "التقنيات", techLang: "اللغات",
     theme: "الوضع الداكن", language: "اللغة", support: "ادعمنا", contact: "تواصل معنا", services: "المزيد من خدماتنا"
   }
@@ -439,11 +455,11 @@ function renderHome() {
 function renderApp(a) {
   cur = a;
   $("aIco").innerHTML = a.icon; $("aName").textContent = nm(a); $("aDev").textContent = DEV();
-  $("aVer").textContent = a.ver; $("aSize").textContent = a.size; $("aAge").textContent = t("age");
+  $("aVer").textContent = a.ver; $("aSize").textContent = a.size; $("aAge").textContent = a.age || t("age");
   var o = $("aOpen"); o.hidden = !(a.apk || a.url); o.href = a.apk || a.url; o.textContent = t(a.apk ? "download" : "open");
   if (a.apk) { o.setAttribute("download", ""); o.removeAttribute("target"); } else { o.removeAttribute("download"); o.target = "_blank"; } $("aDesc").textContent = L(a.desc); $("moreT").textContent = t("more");
   $("aTags").innerHTML = a.tags.map(function (x) { return '<span class="tag o">' + esc(L(x)) + "</span>"; }).join("");
-  var sh = (a.shots || []).map(function (u) { return '<div class="shot"><img src="' + esc(src(u)) + '" alt="" loading="lazy" onerror="shotErr(this)" /></div>'; });
+  var sh = (a.shots || []).map(function (u) { return '<div class="shot" role="button" tabindex="0"><img src="' + esc(src(u)) + '" alt="" loading="lazy" onerror="shotErr(this)" /></div>'; });
   $("shots").innerHTML = sh.join(""); $("shots").hidden = !sh.length;
   $("more").innerHTML = APPS.filter(function (x) { return x.id !== a.id; }).map(card).join("");
   $("safe").innerHTML = SAFE.map(function (s) { var x = s[lang] || s.en; return '<div><span class="tile">' + '<svg viewBox="0 0 24 24">' + ICON.shield + "</svg></span><b>" + esc(x[0]) + "</b>" + esc(x[1]) + "</div>"; }).join("");
@@ -473,6 +489,7 @@ function renderDrawer() {
   }).join("");
   $("contact").innerHTML = CONTACT.map(function (c) { return rowItem(ip(c.p), L(c.n), L(c.v), "", c.h); }).join("");
   $("svc").innerHTML = SERVICES.map(function (s) { return rowItem(ip(s.p), L(s.n), "", "", SITE.orderUrl); }).join("");
+  $("legal").innerHTML = SITE.privacyUrl ? rowItem(ip("M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"), t("privacy"), "", "", SITE.privacyUrl) : "";
 }
 function applyText() {
   document.querySelectorAll("[data-i]").forEach(function (e) { e.textContent = t(e.dataset.i); });
@@ -538,7 +555,38 @@ $("menuBtn").addEventListener("click", function () { openLayer("drawer", this); 
 $("aboutBtn").addEventListener("click", function () { openLayer("sheet", this); });
 document.querySelectorAll("[data-close]").forEach(function (b) { b.addEventListener("click", function () { closeLayers(); }); });
 $("scrim").addEventListener("click", function () { closeLayers(); });
-addEventListener("keydown", function (e) { if (e.key === "Escape") closeLayers(); });
+addEventListener("keydown", function (e) { if (e.key === "Escape") { if (!$("lb").hidden) lbClose(); else closeLayers(); } else if (!$("lb").hidden) { var rtl = document.dir === "rtl"; if (e.key === "ArrowRight") lbStep(rtl ? -1 : 1); if (e.key === "ArrowLeft") lbStep(rtl ? 1 : -1); } });
+
+/* Full-screen screenshots */
+var lbList = [], lbAt = 0, lbX0 = null;
+function lbOpen(i) {
+  lbList = Array.prototype.map.call(document.querySelectorAll("#shots img"), function (m) { return m.src; });
+  if (!lbList.length) return;
+  lbAt = Math.max(0, Math.min(i, lbList.length - 1));
+  $("lb").hidden = false; document.body.style.overflow = "hidden"; lbDraw();
+}
+function lbDraw() {
+  $("lbImg").src = lbList[lbAt]; $("lbC").textContent = (lbAt + 1) + " / " + lbList.length;
+  $("lbP").hidden = $("lbN").hidden = lbList.length < 2;
+}
+function lbStep(d) { if (lbList.length < 2) return; lbAt = (lbAt + d + lbList.length) % lbList.length; lbDraw(); }
+function lbClose() { $("lb").hidden = true; $("lbImg").removeAttribute("src"); document.body.style.overflow = ""; }
+$("lbX").addEventListener("click", lbClose);
+$("lbP").addEventListener("click", function () { lbStep(-1); });
+$("lbN").addEventListener("click", function () { lbStep(1); });
+$("lb").addEventListener("click", function (e) { if (e.target === this || e.target.id === "lbImg") lbClose(); });
+$("lb").addEventListener("touchstart", function (e) { lbX0 = e.touches[0].clientX; }, { passive: true });
+$("lb").addEventListener("touchend", function (e) {
+  if (lbX0 === null) return; var dx = e.changedTouches[0].clientX - lbX0; lbX0 = null;
+  if (Math.abs(dx) > 50) lbStep((dx < 0 ? 1 : -1) * (document.dir === "rtl" ? -1 : 1));
+}, { passive: true });
+$("shots").addEventListener("click", function (e) {
+  var b = e.target.closest(".shot"); if (b) lbOpen(Array.prototype.indexOf.call($("shots").children, b));
+});
+$("shots").addEventListener("keydown", function (e) {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  var b = e.target.closest(".shot"); if (b) { e.preventDefault(); lbOpen(Array.prototype.indexOf.call($("shots").children, b)); }
+});
 $("tbHome").addEventListener("click", function () { location.hash = "home"; scrollTo(0, 0); });
 $("tbSearch").addEventListener("click", function () { location.hash = "search"; setTimeout(function () { $("q").focus(); }, 60); });
 $("tbTheme").addEventListener("click", function () { setTheme(theme === "dark" ? "day" : "dark"); });

@@ -2,7 +2,8 @@
   "site": {
     "dev": "Minimalist +",
     "heroArt": true,
-    "orderUrl": "https://wa.me/213552790181"
+    "orderUrl": "https://t.me/kira_desu92i",
+    "privacyUrl": "https://kira92i.github.io/MinimalistPlus/privacy.html"
   },
   "imgBase": "shots/",
   "text": {
@@ -16,30 +17,155 @@
     }
   },
   "cats": {
+    "art-design": {
+      "en": "Art & Design",
+      "ar": "فن وتصميم"
+    },
+    "auto-vehicles": {
+      "en": "Auto & Vehicles",
+      "ar": "سيارات ومركبات"
+    },
+    "beauty": {
+      "en": "Beauty",
+      "ar": "جمال"
+    },
+    "books-reference": {
+      "en": "Books & Reference",
+      "ar": "كتب ومراجع"
+    },
+    "business": {
+      "en": "Business",
+      "ar": "أعمال"
+    },
+    "comics": {
+      "en": "Comics",
+      "ar": "كوميكس"
+    },
+    "communication": {
+      "en": "Communication",
+      "ar": "تواصل"
+    },
+    "dating": {
+      "en": "Dating",
+      "ar": "تعارف"
+    },
+    "education": {
+      "en": "Education",
+      "ar": "تعليم"
+    },
+    "entertainment": {
+      "en": "Entertainment",
+      "ar": "ترفيه"
+    },
+    "events": {
+      "en": "Events",
+      "ar": "فعاليات"
+    },
+    "finance": {
+      "en": "Finance",
+      "ar": "مال"
+    },
+    "food-drink": {
+      "en": "Food & Drink",
+      "ar": "طعام وشراب"
+    },
+    "health-fitness": {
+      "en": "Health & Fitness",
+      "ar": "صحة ولياقة"
+    },
+    "house-home": {
+      "en": "House & Home",
+      "ar": "منزل وديكور"
+    },
+    "libraries-demo": {
+      "en": "Libraries & Demo",
+      "ar": "مكتبات وعروض"
+    },
+    "lifestyle": {
+      "en": "Lifestyle",
+      "ar": "نمط حياة"
+    },
+    "maps-navigation": {
+      "en": "Maps & Navigation",
+      "ar": "خرائط وملاحة"
+    },
+    "medical": {
+      "en": "Medical",
+      "ar": "طب"
+    },
+    "music-audio": {
+      "en": "Music & Audio",
+      "ar": "موسيقى وصوتيات"
+    },
+    "news-magazines": {
+      "en": "News & Magazines",
+      "ar": "أخبار ومجلات"
+    },
+    "parenting": {
+      "en": "Parenting",
+      "ar": "أبوة وأمومة"
+    },
+    "personalization": {
+      "en": "Personalization",
+      "ar": "تخصيص"
+    },
+    "photography": {
+      "en": "Photography",
+      "ar": "تصوير"
+    },
+    "productivity": {
+      "en": "Productivity",
+      "ar": "إنتاجية"
+    },
     "religion": {
       "en": "Religion",
       "ar": "دين"
+    },
+    "shopping": {
+      "en": "Shopping",
+      "ar": "تسوق"
+    },
+    "social": {
+      "en": "Social",
+      "ar": "اجتماعي"
+    },
+    "sports": {
+      "en": "Sports",
+      "ar": "رياضة"
     },
     "tools": {
       "en": "Tools",
       "ar": "أدوات"
     },
+    "travel-local": {
+      "en": "Travel & Local",
+      "ar": "سفر ومحلي"
+    },
+    "video": {
+      "en": "Video Players & Editors",
+      "ar": "فيديو ومحررات"
+    },
+    "weather": {
+      "en": "Weather",
+      "ar": "طقس"
+    },
     "soon": {
-      "en": "audio",
-      "ar": "صوت"
+      "en": "Soon",
+      "ar": "قريباً"
     }
   },
   "defaults": {
     "size": "1 MB",
     "ver": "1.0",
-    "upd": "Nov 2026",
+    "upd": "Dec 2026",
+    "age": "3+",
     "plat": {
-      "en": "Web app",
-      "ar": "تطبيق ويب"
+      "en": "Android",
+      "ar": "أندرويد"
     },
     "req": {
-      "en": "Any modern browser",
-      "ar": "أي متصفح حديث"
+      "en": "Android 5.0 (SDK 21) or higher",
+      "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
     },
     "stack": "HTML · CSS · JavaScript",
     "langs": {
@@ -58,6 +184,7 @@
     "size": "1 MB",
     "ver": "1.0",
     "upd": "Dec 2026",
+    "age": "3+",
     "url": "",
     "apk": "",
     "icon": "",
@@ -68,12 +195,12 @@
     "tags": [],
     "shots": [],
     "plat": {
-      "en": "Web app",
-      "ar": "تطبيق ويب"
+      "en": "Android",
+      "ar": "أندرويد"
     },
     "req": {
-      "en": "Any modern browser",
-      "ar": "أي متصفح حديث"
+      "en": "Android 5.0 (SDK 21) or higher",
+      "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
     },
     "stack": "HTML · CSS · JavaScript",
     "langs": {
@@ -86,55 +213,18 @@
     {
       "id": "app-1",
       "name": {
-        "en": "NOTE +",
-        "ar": "NOTE +"
+        "en": "",
+        "ar": ""
       },
-      "cat": "tools",
-      "soon": false,
-      "size": "193 KB",
-      "ver": "1.0",
-      "upd": "Dec 2026",
-      "url": "",
-      "apk": "https://github.com/Kira92i/MinimalistPlus/releases/download/app-1/app-1.apk",
-      "icon": "icons/app-1.png",
-      "desc": {
-        "en": "Note + is a perfect tool for saving your thoughts in one app.\nWe created this note app to keep your sensitive informations private and secure without relying on external servers.\nYour data is yours alone because of the features built-in.and the way this app works, without cloude server and background services.",
-        "ar": "يُعدّ تطبيق Note + أداة مثالية لحفظ أفكارك وملاحظاتك في تطبيق واحد.\n\nلقد أنشأنا تطبيق الملاحظات هذا للحفاظ على خصوصية معلوماتك الحساسة وحمايتها، دون الاعتماد على خوادم خارجية.\n\nبياناتك ملكك وحدك، بفضل الميزات المدمجة في التطبيق وطريقة عمله، إذ لا يعتمد على خوادم سحابية أو خدمات تعمل في الخلفية."
-      },
-      "tags": [],
-      "shots": [
-        "app-1/1796379728976.jpg",
-        "app-1/1796379747035.jpg"
-      ],
-      "plat": {
-        "en": "Web app",
-        "ar": "تطبيق ويب"
-      },
-      "req": {
-        "en": "Android 5.0 +",
-        "ar": "أندرويد 5.0 +"
-      },
-      "stack": "HTML · CSS · JavaScript",
-      "langs": {
-        "en": "Arabic",
-        "ar": "العربية"
-      },
-      "featured": true
-    },
-    {
-      "id": "app-2",
-      "name": {
-        "en": "DNS +",
-        "ar": "DNS +"
-      },
-      "cat": "tools",
+      "cat": "soon",
       "soon": true,
       "size": "1 MB",
       "ver": "1.0",
       "upd": "Dec 2026",
+      "age": "3+",
       "url": "",
       "apk": "",
-      "icon": "icons/app-2.png",
+      "icon": "",
       "desc": {
         "en": "",
         "ar": ""
@@ -142,12 +232,192 @@
       "tags": [],
       "shots": [],
       "plat": {
-        "en": "Web app",
-        "ar": "تطبيق ويب"
+        "en": "Android",
+        "ar": "أندرويد"
       },
       "req": {
-        "en": "Android 5.0 +",
-        "ar": "اندرويد 5.0 +"
+        "en": "Android 5.0 (SDK 21) or higher",
+        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-2",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "age": "3+",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Android",
+        "ar": "أندرويد"
+      },
+      "req": {
+        "en": "Android 5.0 (SDK 21) or higher",
+        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-3",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "age": "3+",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Android",
+        "ar": "أندرويد"
+      },
+      "req": {
+        "en": "Android 5.0 (SDK 21) or higher",
+        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-4",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "age": "3+",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Android",
+        "ar": "أندرويد"
+      },
+      "req": {
+        "en": "Android 5.0 (SDK 21) or higher",
+        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-5",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "age": "3+",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Android",
+        "ar": "أندرويد"
+      },
+      "req": {
+        "en": "Android 5.0 (SDK 21) or higher",
+        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
+    },
+    {
+      "id": "app-6",
+      "name": {
+        "en": "",
+        "ar": ""
+      },
+      "cat": "soon",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "age": "3+",
+      "url": "",
+      "apk": "",
+      "icon": "",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Android",
+        "ar": "أندرويد"
+      },
+      "req": {
+        "en": "Android 5.0 (SDK 21) or higher",
+        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
       },
       "stack": "HTML · CSS · JavaScript",
       "langs": {
@@ -248,6 +518,15 @@
       },
       "h": "https://t.me/kira_desu92i",
       "p": "M21 4L3 11l5.500 2L10 19l3-3.500L17.500 19zM8.500 13L21 4"
+    },
+    {
+      "n": "WhatsApp",
+      "v": {
+        "en": "Chat with us",
+        "ar": "تحدّث معنا"
+      },
+      "h": "https://wa.me/qr/SWRUOYDR2XA6J1",
+      "p": "M4 20l1.300-4.200A8 8 0 118.200 18.800z"
     }
   ],
   "services": [
