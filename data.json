@@ -91,11 +91,11 @@
       },
       "cat": "tools",
       "soon": false,
-      "size": "200 kb",
+      "size": "193 KB",
       "ver": "1.0",
       "upd": "Dec 2026",
       "url": "",
-      "apk": "",
+      "apk": "https://github.com/Kira92i/MinimalistPlus/releases/download/app-1/app-1.apk",
       "icon": "icons/app-1.png",
       "desc": {
         "en": "Note + is a perfect tool for saving your thoughts in one app.\nWe created this note app to keep your sensitive informations private and secure without relying on external servers.\nYour data is yours alone because of the features built-in.and the way this app works, without cloude server and background services.",
