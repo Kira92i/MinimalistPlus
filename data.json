@@ -2,7 +2,7 @@
   "site": {
     "dev": "Minimalist +",
     "heroArt": true,
-    "orderUrl": "https://t.me/kira_desu92i"
+    "orderUrl": "https://wa.me/213552790181"
   },
   "imgBase": "shots/",
   "text": {
@@ -25,8 +25,8 @@
       "ar": "أدوات"
     },
     "soon": {
-      "en": "Soon",
-      "ar": "قريباً"
+      "en": "audio",
+      "ar": "صوت"
     }
   },
   "defaults": {
@@ -117,181 +117,6 @@
         "ar": "العربية"
       },
       "featured": true
-    },
-    {
-      "id": "app-2",
-      "name": {
-        "en": "",
-        "ar": ""
-      },
-      "cat": "soon",
-      "soon": true,
-      "size": "1 MB",
-      "ver": "1.0",
-      "upd": "Dec 2026",
-      "url": "",
-      "apk": "",
-      "icon": "",
-      "desc": {
-        "en": "",
-        "ar": ""
-      },
-      "tags": [],
-      "shots": [],
-      "plat": {
-        "en": "Web app",
-        "ar": "تطبيق ويب"
-      },
-      "req": {
-        "en": "Any modern browser",
-        "ar": "أي متصفح حديث"
-      },
-      "stack": "HTML · CSS · JavaScript",
-      "langs": {
-        "en": "Arabic",
-        "ar": "العربية"
-      },
-      "featured": false
-    },
-    {
-      "id": "app-3",
-      "name": {
-        "en": "",
-        "ar": ""
-      },
-      "cat": "soon",
-      "soon": true,
-      "size": "1 MB",
-      "ver": "1.0",
-      "upd": "Dec 2026",
-      "url": "",
-      "apk": "",
-      "icon": "",
-      "desc": {
-        "en": "",
-        "ar": ""
-      },
-      "tags": [],
-      "shots": [],
-      "plat": {
-        "en": "Web app",
-        "ar": "تطبيق ويب"
-      },
-      "req": {
-        "en": "Any modern browser",
-        "ar": "أي متصفح حديث"
-      },
-      "stack": "HTML · CSS · JavaScript",
-      "langs": {
-        "en": "Arabic",
-        "ar": "العربية"
-      },
-      "featured": false
-    },
-    {
-      "id": "app-4",
-      "name": {
-        "en": "",
-        "ar": ""
-      },
-      "cat": "soon",
-      "soon": true,
-      "size": "1 MB",
-      "ver": "1.0",
-      "upd": "Dec 2026",
-      "url": "",
-      "apk": "",
-      "icon": "",
-      "desc": {
-        "en": "",
-        "ar": ""
-      },
-      "tags": [],
-      "shots": [],
-      "plat": {
-        "en": "Web app",
-        "ar": "تطبيق ويب"
-      },
-      "req": {
-        "en": "Any modern browser",
-        "ar": "أي متصفح حديث"
-      },
-      "stack": "HTML · CSS · JavaScript",
-      "langs": {
-        "en": "Arabic",
-        "ar": "العربية"
-      },
-      "featured": false
-    },
-    {
-      "id": "app-5",
-      "name": {
-        "en": "",
-        "ar": ""
-      },
-      "cat": "soon",
-      "soon": true,
-      "size": "1 MB",
-      "ver": "1.0",
-      "upd": "Dec 2026",
-      "url": "",
-      "apk": "",
-      "icon": "",
-      "desc": {
-        "en": "",
-        "ar": ""
-      },
-      "tags": [],
-      "shots": [],
-      "plat": {
-        "en": "Web app",
-        "ar": "تطبيق ويب"
-      },
-      "req": {
-        "en": "Any modern browser",
-        "ar": "أي متصفح حديث"
-      },
-      "stack": "HTML · CSS · JavaScript",
-      "langs": {
-        "en": "Arabic",
-        "ar": "العربية"
-      },
-      "featured": false
-    },
-    {
-      "id": "app-6",
-      "name": {
-        "en": "",
-        "ar": ""
-      },
-      "cat": "soon",
-      "soon": true,
-      "size": "1 MB",
-      "ver": "1.0",
-      "upd": "Dec 2026",
-      "url": "",
-      "apk": "",
-      "icon": "",
-      "desc": {
-        "en": "",
-        "ar": ""
-      },
-      "tags": [],
-      "shots": [],
-      "plat": {
-        "en": "Web app",
-        "ar": "تطبيق ويب"
-      },
-      "req": {
-        "en": "Any modern browser",
-        "ar": "أي متصفح حديث"
-      },
-      "stack": "HTML · CSS · JavaScript",
-      "langs": {
-        "en": "Arabic",
-        "ar": "العربية"
-      },
-      "featured": false
     }
   ],
   "safe": [
@@ -385,15 +210,6 @@
       },
       "h": "https://t.me/kira_desu92i",
       "p": "M21 4L3 11l5.500 2L10 19l3-3.500L17.500 19zM8.500 13L21 4"
-    },
-    {
-      "n": "WhatsApp",
-      "v": {
-        "en": "Chat with us",
-        "ar": "تحدّث معنا"
-      },
-      "h": "https://wa.me/qr/SWRUOYDR2XA6J1",
-      "p": "M4 20l1.300-4.200A8 8 0 118.200 18.800z"
     }
   ],
   "services": [
