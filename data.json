@@ -207,7 +207,7 @@
         "ar": "NOTE +"
       },
       "cat": "tools",
-      "soon": false,
+      "soon": true,
       "size": "193 KB",
       "ver": "1.0",
       "upd": "Dec 2026",
@@ -237,7 +237,7 @@
         "en": "Android 5.0 (SDK 21) or higher",
         "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
       },
-      "featured": false
+      "featured": true
     }
   ],
   "safe": [
