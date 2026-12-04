@@ -86,17 +86,17 @@
     {
       "id": "app-1",
       "name": {
-        "en": "",
-        "ar": ""
+        "en": "NOTE +",
+        "ar": "NOTE +"
       },
-      "cat": "soon",
+      "cat": "tools",
       "soon": true,
       "size": "1 MB",
       "ver": "1.0",
       "upd": "Dec 2026",
       "url": "",
       "apk": "",
-      "icon": "",
+      "icon": "icons/app-1.png",
       "desc": {
         "en": "",
         "ar": ""
@@ -116,7 +116,7 @@
         "en": "Arabic",
         "ar": "العربية"
       },
-      "featured": false
+      "featured": true
     },
     {
       "id": "app-2",
