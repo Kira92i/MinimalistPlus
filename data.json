@@ -2,7 +2,7 @@
   "site": {
     "dev": "Minimalist +",
     "heroArt": true,
-    "orderUrl": "https://t.me/kira_desu92i",
+    "orderUrl": "https://Kira92i.github.io/Personal-information/services.html",
     "privacyUrl": "https://kira92i.github.io/MinimalistPlus/privacy.html"
   },
   "imgBase": "shots/",
@@ -166,11 +166,6 @@
     "req": {
       "en": "Android 5.0 (SDK 21) or higher",
       "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
-    },
-    "stack": "HTML · CSS · JavaScript",
-    "langs": {
-      "en": "Arabic",
-      "ar": "العربية"
     }
   },
   "appTemplate": {
@@ -201,11 +196,6 @@
     "req": {
       "en": "Android 5.0 (SDK 21) or higher",
       "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
-    },
-    "stack": "HTML · CSS · JavaScript",
-    "langs": {
-      "en": "Arabic",
-      "ar": "العربية"
     },
     "featured": false
   },
@@ -347,15 +337,6 @@
       "h": "https://t.me/kira_desu92i",
       "p": "M21 4L3 11l5.500 2L10 19l3-3.500L17.500 19zM8.500 13L21 4"
     },
-    {
-      "n": "WhatsApp",
-      "v": {
-        "en": "Chat with us",
-        "ar": "تحدّث معنا"
-      },
-      "h": "https://wa.me/qr/SWRUOYDR2XA6J1",
-      "p": "M4 20l1.300-4.200A8 8 0 118.200 18.800z"
-    }
   ],
   "services": [
     {
