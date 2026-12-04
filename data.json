@@ -237,11 +237,6 @@
         "en": "Android 5.0 (SDK 21) or higher",
         "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
       },
-      "stack": "HTML · CSS · JavaScript",
-      "langs": {
-        "en": "Arabic",
-        "ar": "العربية"
-      },
       "featured": false
     }
   ],
@@ -336,7 +331,7 @@
       },
       "h": "https://t.me/kira_desu92i",
       "p": "M21 4L3 11l5.500 2L10 19l3-3.500L17.500 19zM8.500 13L21 4"
-    },
+    }
   ],
   "services": [
     {

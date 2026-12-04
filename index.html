@@ -350,7 +350,7 @@ var T = {
     sVer: "Version", sSize: "Size", sAge: "Age", age: "3+", about: "About this app", more: "More from {dev}", safety: "Data safety",
     safeNote: "Privacy practices may vary. This information was provided by the developer.",
     searchPh: "Search Minimalist +", all: "All", none: "No matching apps.", soon: "Soon", comingSoon: "Coming soon", download: "Download", privacy: "Privacy policy", legal: "Legal", prev: "Previous", next: "Next", back: "Back", close: "Close", settings: "Settings", menuOpen: "Open menu", menuClose: "Close menu",
-    tech: "Technical info", techVer: "Version", techUpd: "Last updated", techSize: "Size", techPlat: "Platform", techReq: "Requires", techStack: "Built with", techLang: "Languages",
+    tech: "Technical info", techVer: "Version", techUpd: "Last updated", techSize: "Size", techPlat: "Platform", techReq: "Requires",
     theme: "Dark mode", language: "Language", support: "Support us", contact: "Contact", services: "More online services"
   },
   ar: {
@@ -360,7 +360,7 @@ var T = {
     sVer: "الإصدار", sSize: "الحجم", sAge: "العمر", age: "3+", about: "لمحة عن هذا التطبيق", more: "المزيد من {dev}", safety: "أمان البيانات",
     safeNote: "قد تختلف ممارسات الخصوصية. هذه المعلومات مقدَّمة من المطوّر.",
     searchPh: "ابحث في Minimalist +", all: "الكل", none: "لا توجد تطبيقات مطابقة.", soon: "قريباً", comingSoon: "قريباً", download: "تحميل", privacy: "سياسة الخصوصية", legal: "قانوني", prev: "السابق", next: "التالي", back: "رجوع", close: "إغلاق", settings: "الإعدادات", menuOpen: "فتح القائمة", menuClose: "إغلاق القائمة",
-    tech: "معلومات تقنية", techVer: "الإصدار", techUpd: "آخر تحديث", techSize: "الحجم", techPlat: "المنصّة", techReq: "المتطلبات", techStack: "التقنيات", techLang: "اللغات",
+    tech: "معلومات تقنية", techVer: "الإصدار", techUpd: "آخر تحديث", techSize: "الحجم", techPlat: "المنصّة", techReq: "المتطلبات",
     theme: "الوضع الداكن", language: "اللغة", support: "ادعمنا", contact: "تواصل معنا", services: "المزيد من خدماتنا"
   }
 };
@@ -463,7 +463,7 @@ function renderApp(a) {
   $("shots").innerHTML = sh.join(""); $("shots").hidden = !sh.length;
   $("more").innerHTML = APPS.filter(function (x) { return x.id !== a.id; }).map(card).join("");
   $("safe").innerHTML = SAFE.map(function (s) { var x = s[lang] || s.en; return '<div><span class="tile">' + '<svg viewBox="0 0 24 24">' + ICON.shield + "</svg></span><b>" + esc(x[0]) + "</b>" + esc(x[1]) + "</div>"; }).join("");
-  $("kv").innerHTML = [["techVer", a.ver], ["techUpd", a.upd], ["techSize", a.size], ["techPlat", L(a.plat)], ["techReq", L(a.req)], ["techStack", a.stack], ["techLang", L(a.langs)]]
+  $("kv").innerHTML = [["techVer", a.ver], ["techUpd", a.upd], ["techSize", a.size], ["techPlat", L(a.plat)], ["techReq", L(a.req)]]
     .map(function (r) { return '<div class="item"><span class="data">' + esc(t(r[0])) + "</span><b>" + esc(r[1]) + "</b></div>"; }).join("");
   document.title = nm(a) + " — Minimalist +";
 }
