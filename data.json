@@ -211,26 +211,34 @@
   },
   "apps": [
     {
-      "id": "app-1",
+      "id": "note",
       "name": {
-        "en": "",
-        "ar": ""
+        "en": "NOTE +",
+        "ar": "NOTE +"
       },
-      "cat": "soon",
-      "soon": true,
-      "size": "1 MB",
+      "cat": "tools",
+      "soon": false,
+      "size": "193 KB",
       "ver": "1.0",
       "upd": "Dec 2026",
       "age": "3+",
       "url": "",
-      "apk": "",
-      "icon": "",
+      "apk": "https://github.com/Kira92i/MinimalistPlus/releases/download/note/note-1.0.apk",
+      "icon": "icons/app-1.png",
       "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Note + is a perfect tool for saving your thoughts in one app.\nWe created this note app to keep your sensitive informations private and secure without relying on external servers.\nYour data is yours alone because of the features built-in.and the way this app works, without cloude server and background services.",
+        "ar": "يُعدّ تطبيق Note + أداة مثالية لحفظ أفكارك وملاحظاتك في تطبيق واحد.\n\nلقد أنشأنا تطبيق الملاحظات هذا للحفاظ على خصوصية معلوماتك الحساسة وحمايتها، دون الاعتماد على خوادم خارجية.\n\nبياناتك ملكك وحدك، بفضل الميزات المدمجة في التطبيق وطريقة عمله، إذ لا يعتمد على خوادم سحابية أو خدمات تعمل في الخلفية."
       },
-      "tags": [],
-      "shots": [],
+      "tags": [
+        {
+          "en": "Tools",
+          "ar": "أدوات"
+        }
+      ],
+      "shots": [
+        "app-1/1796384525073.jpg",
+        "app-1/1796384535020.jpg"
+      ],
       "plat": {
         "en": "Android",
         "ar": "أندرويد"
