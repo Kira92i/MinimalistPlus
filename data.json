@@ -91,15 +91,15 @@
       },
       "cat": "tools",
       "soon": false,
-      "size": "1 MB",
+      "size": "200 kb",
       "ver": "1.0",
       "upd": "Dec 2026",
       "url": "",
       "apk": "",
       "icon": "icons/app-1.png",
       "desc": {
-        "en": "",
-        "ar": ""
+        "en": "Note + is a perfect tool for saving your thoughts in one app.\nWe created this note app to keep your sensitive informations private and secure without relying on external servers.\nYour data is yours alone because of the features built-in.and the way this app works, without cloude server and background services.",
+        "ar": "يُعدّ تطبيق Note + أداة مثالية لحفظ أفكارك وملاحظاتك في تطبيق واحد.\n\nلقد أنشأنا تطبيق الملاحظات هذا للحفاظ على خصوصية معلوماتك الحساسة وحمايتها، دون الاعتماد على خوادم خارجية.\n\nبياناتك ملكك وحدك، بفضل الميزات المدمجة في التطبيق وطريقة عمله، إذ لا يعتمد على خوادم سحابية أو خدمات تعمل في الخلفية."
       },
       "tags": [],
       "shots": [],
@@ -108,8 +108,8 @@
         "ar": "تطبيق ويب"
       },
       "req": {
-        "en": "Any modern browser",
-        "ar": "أي متصفح حديث"
+        "en": "Android 5.0 +",
+        "ar": "أندرويد 5.0 +"
       },
       "stack": "HTML · CSS · JavaScript",
       "langs": {
