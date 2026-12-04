@@ -117,6 +117,41 @@
         "ar": "العربية"
       },
       "featured": true
+    },
+    {
+      "id": "app-2",
+      "name": {
+        "en": "DNS +",
+        "ar": "DNS +"
+      },
+      "cat": "tools",
+      "soon": true,
+      "size": "1 MB",
+      "ver": "1.0",
+      "upd": "Dec 2026",
+      "url": "",
+      "apk": "",
+      "icon": "icons/app-2.png",
+      "desc": {
+        "en": "",
+        "ar": ""
+      },
+      "tags": [],
+      "shots": [],
+      "plat": {
+        "en": "Web app",
+        "ar": "تطبيق ويب"
+      },
+      "req": {
+        "en": "Android 5.0 +",
+        "ar": "اندرويد 5.0 +"
+      },
+      "stack": "HTML · CSS · JavaScript",
+      "langs": {
+        "en": "Arabic",
+        "ar": "العربية"
+      },
+      "featured": false
     }
   ],
   "safe": [
