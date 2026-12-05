@@ -1,9 +1,9 @@
 {
   "versionCode": 1,
-  "versionName": "1.0",
-  "title": "test",
-  "message": "test message",
+  "versionName": "1.0 alpha",
+  "title": "​Fresh gear just landed! Time to level up! ⚡🔥",
+  "message": "​🚀 New build unlocked! Expect smoother vibes, sharper moves, and fresh upgrades under the hood. Tap Update to jump right in! ✨⚡",
   "force": false,
-  "icon": "download",
-  "updatedAt": 1796307338325
+  "icon": "sparkles",
+  "updatedAt": 1796500856922
 }
