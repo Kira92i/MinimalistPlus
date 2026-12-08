@@ -1,1 +1,70 @@
+name: Discord Notifications
 
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      title:
+        description: Important update title
+        required: true
+        type: string
+      message:
+        description: Short update details
+        required: true
+        type: string
+      url:
+        description: Optional link to the update
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  notify-discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send release notification
+        if: github.event_name == 'release'
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          RELEASE_NAME: ${{ github.event.release.name || github.event.release.tag_name }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          RELEASE_BODY: ${{ github.event.release.body }}
+          RELEASE_URL: ${{ github.event.release.html_url }}
+          REPOSITORY: ${{ github.repository }}
+          IS_PRERELEASE: ${{ github.event.release.prerelease }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          title = os.environ["RELEASE_NAME"]
+          tag = os.environ["RELEASE_TAG"]
+          body = (os.environ.get("RELEASE_BODY") or "").strip()
+          body = body[:3000] if body else "No release notes provided."
+          kind = "Pre-release" if os.environ["IS_PRERELEASE"].lower() == "true" else "New release"
+          content = f"🚀 **{kind}: {title} ({tag})**\n**Repository:** {os.environ['REPOSITORY']}\n\n{body}\n\n[View release]({os.environ['RELEASE_URL']})"
+          data = json.dumps({"content": content, "allowed_mentions": {"parse": []}}).encode()
+          req = urllib.request.Request(os.environ["DISCORD_WEBHOOK"], data=data, headers={"Content-Type":"application/json"}, method="POST")
+          urllib.request.urlopen(req, timeout=20).read()
+          PY
+
+      - name: Send manually approved important update
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          TITLE: ${{ inputs.title }}
+          MESSAGE: ${{ inputs.message }}
+          UPDATE_URL: ${{ inputs.url }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          content = f"📢 **Important update: {os.environ['TITLE']}**\n**Repository:** {os.environ['REPOSITORY']}\n\n{os.environ['MESSAGE']}"
+          url = os.environ.get("UPDATE_URL", "").strip()
+          if url:
+              content += f"\n\n[Read more]({url})"
+          data = json.dumps({"content": content, "allowed_mentions": {"parse": []}}).encode()
+          req = urllib.request.Request(os.environ["DISCORD_WEBHOOK"], data=data, headers={"Content-Type":"application/json"}, method="POST")
+          urllib.request.urlopen(req, timeout=20).read()
+          PY
