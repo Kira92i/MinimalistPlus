@@ -10,20 +10,35 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
+      - name: Wait 30 minutes
+        run: sleep 1800
+
       - name: Send message
         env:
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           EVENT: ${{ github.event_name }}
-          REPO: ${{ github.repository }}
+          # ===== EDIT THESE =====
+          STORE_URL: "https://kira92i.github.io/MinimalistPlus/"
+          RELEASE_TITLE: "🚀 MinimalistPlus update"
+          RELEASE_TEXT: "A new version is available. Update it from the store:"
+          PACKAGE_TITLE: "📦 MinimalistPlus package update"
+          PACKAGE_TEXT: "A new package version was published."
+          # ======================
           TAG: ${{ github.event.release.tag_name }}
-          URL: ${{ github.event.release.html_url }}
+          NAME: ${{ github.event.release.name }}
+          BODY: ${{ github.event.release.body }}
           PKG: ${{ github.event.registry_package.name }}
           VER: ${{ github.event.registry_package.package_version.version }}
         run: |
           if [ "$EVENT" = "release" ]; then
-            MSG="🚀 New release $TAG in $REPO $URL"
+            TITLE="$RELEASE_TITLE ${NAME:-$TAG}"
+            NOTES=$(printf '%s' "$BODY" | cut -c1-800)
+            DESC="$RELEASE_TEXT"$'\n\n'"$NOTES"$'\n\n'"[⬇️ Download from the store]($STORE_URL)"
           else
-            MSG="📦 Package $PKG $VER published in $REPO"
+            TITLE="$PACKAGE_TITLE $VER"
+            DESC="$PACKAGE_TEXT"$'\n\n'"[⬇️ Download from the store]($STORE_URL)"
           fi
           curl -sS -H "Content-Type: application/json" \
-            -d "$(jq -n --arg c "$MSG" '{content: $c}')" "$WEBHOOK"
+            -d "$(jq -n --arg t "$TITLE" --arg d "$DESC" --arg u "$STORE_URL" \
+              '{embeds:[{title:$t,description:$d,url:$u,color:5814783}]}')" \
+            "$WEBHOOK"
