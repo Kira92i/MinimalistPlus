@@ -1,12 +1,12 @@
 # Minimalist +
 
-A lightweight, responsive app store for minimalist Android tools.
+A lightweight, responsive app store for minimalist Android apps.
 
 **Live website:** https://kira92i.github.io/MinimalistPlus/
 
 ## About
 
-Minimalist + is a static, mobile-first web catalog for Android apps created by Minimalist +. It presents app details, screenshots, versions, download links, privacy information, and support options in an animated, responsive interface.
+Minimalist + is a static, mobile-first web catalog for Android apps created by Kira92i. It presents app details, screenshots, versions, download links, privacy information, and support options in an animated, responsive interface.
 
 The store supports English and Arabic, including right-to-left layouts, with dark and light themes.
 
@@ -44,27 +44,6 @@ MinimalistPlus/
 └── .github/        # Repository automation and configuration
 ```
 
-## Getting Started
-
-The project is static and can be served by any web server.
-
-### Run locally
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/Kira92i/MinimalistPlus.git
-   cd MinimalistPlus
-   ```
-
-2. Start a local server:
-
-   ```bash
-   python3 -m http.server 8080
-   ```
-
-3. Open http://localhost:8080 in your browser.
-
 ## Updating the App Catalog
 
 App information is stored in `data.json`. Add or modify entries in the `apps` array using the existing structure:
@@ -100,7 +79,3 @@ Privacy details are available on the [Privacy Policy page](https://kira92i.githu
 ## License
 
 No license has been specified for this repository yet.
-
-## Contributing
-
-Contributions are welcome. You can open an issue or submit a pull request with improvements, bug fixes, or app additions.
