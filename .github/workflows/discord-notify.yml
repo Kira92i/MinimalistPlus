@@ -1,4 +1,5 @@
 name: Notify Discord
+
 on:
   release:
     types: [published]
@@ -9,11 +10,20 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
-      - name: Release
-        if: github.event_name == 'release'
+      - name: Send message
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name }}
+          URL: ${{ github.event.release.html_url }}
+          PKG: ${{ github.event.registry_package.name }}
+          VER: ${{ github.event.registry_package.package_version.version }}
         run: |
-          curl -H "Content-Type: application/json" -d "{\"content\": \"🚀 New release **${{ github.event.release.tag_name }}** in ${{ github.repository }}\n${{ github.event.release.html_url }}\"}" "${{ secrets.DISCORD_WEBHOOK }}"
-      - name: Package
-        if: github.event_name == 'registry_package'
-        run: |
-          curl -H "Content-Type: application/json" -d "{\"content\": \"📦 Package **${{ github.event.registry_package.name }}** ${{ github.event.registry_package.package_version.version }} published in ${{ github.repository }}\"}" "${{ secrets.DISCORD_WEBHOOK }}"
+          if [ "$EVENT" = "release" ]; then
+            MSG="🚀 New release $TAG in $REPO $URL"
+          else
+            MSG="📦 Package $PKG $VER published in $REPO"
+          fi
+          curl -sS -H "Content-Type: application/json" \
+            -d "$(jq -n --arg c "$MSG" '{content: $c}')" "$WEBHOOK"
