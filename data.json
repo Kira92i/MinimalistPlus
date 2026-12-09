@@ -369,45 +369,10 @@
   "services": [
     {
       "n": {
-        "en": "Personal page design",
-        "ar": "تصميم صفحات شخصية"
+        "en": "Our online services ",
+        "ar": "خدماتنا الرقمية"
       },
       "p": "M3 5h18v14H3zM3 9h18"
-    },
-    {
-      "n": {
-        "en": "Game top-ups & gift cards",
-        "ar": "شحن الألعاب وبطاقات الهدايا"
-      },
-      "p": "M6 8h12a3 3 0 013 3v3a3 3 0 01-5 2l-1-1H9l-1 1a3 3 0 01-5-2v-3a3 3 0 013-3zM8 11v3M6.500 12.500h3"
-    },
-    {
-      "n": {
-        "en": "Genshin Impact maps farming",
-        "ar": "فارمنج خرائط Genshin Impact"
-      },
-      "p": "M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4z"
-    },
-    {
-      "n": {
-        "en": "AliExpress shopping",
-        "ar": "التسوق من AliExpress"
-      },
-      "p": "M5 8h14l-1 12H6zM9 8a3 3 0 016 0"
-    },
-    {
-      "n": {
-        "en": "VISA & virtual cards",
-        "ar": "طلبات VISA والبطاقات الافتراضية"
-      },
-      "p": "M3 6h18v12H3zM3 10h18"
-    },
-    {
-      "n": {
-        "en": "US Google account",
-        "ar": "حساب Google أمريكي"
-      },
-      "p": "M12 4a4 4 0 100 8 4 4 0 000-8zM4 21c0-4 4-6 8-6s8 2 8 6"
     }
   ]
 }
