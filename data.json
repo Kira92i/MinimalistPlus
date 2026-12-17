@@ -251,10 +251,10 @@
       "size": "1 MB",
       "ver": "1.0",
       "upd": "Dec 2026",
-      "age": "6+",
+      "age": "3+",
       "url": "",
       "apk": "",
-      "icon": "icons/app-2.png",
+      "icon": "icons/lte.png",
       "desc": {
         "en": "",
         "ar": ""
@@ -275,8 +275,8 @@
         "ar": "أندرويد"
       },
       "req": {
-        "en": "Android 5.0 (SDK 21) or higher",
-        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
+        "en": "Android 6.0 (SDK 23) or higher",
+        "ar": "أندرويد 6.0 (SDK 23) أو أحدث"
       },
       "featured": false
     }
