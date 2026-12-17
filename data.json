@@ -206,38 +206,37 @@
         "en": "NOTE +",
         "ar": "NOTE +"
       },
-      "cat": "tools",
+      "cat": "productivity",
       "soon": true,
       "size": "157 KB",
-      "ver": "1.0 alpha",
+      "ver": "1.0",
       "upd": "Dec 2026",
       "age": "3+",
       "url": "",
       "apk": "https://github.com/Kira92i/MinimalistPlus/releases/download/note/note-1.0alpha.apk",
       "icon": "icons/app-1.png",
       "desc": {
-        "en": "Note + is a perfect tool for saving your thoughts in one app.\nWe created this note app to keep your sensitive informations private and secure without relying on external servers.\nYour data is yours alone because of the features built-in.and the way this app works, without cloude server and background services.",
-        "ar": "يُعدّ تطبيق Note + أداة مثالية لحفظ أفكارك وملاحظاتك في تطبيق واحد.\n\nلقد أنشأنا تطبيق الملاحظات هذا للحفاظ على خصوصية معلوماتك الحساسة وحمايتها، دون الاعتماد على خوادم خارجية.\n\nبياناتك ملكك وحدك، بفضل الميزات المدمجة في التطبيق وطريقة عمله، إذ لا يعتمد على خوادم سحابية أو خدمات تعمل في الخلفية."
+        "en": "Note + is a perfect tool for saving your thoughts in one app.\nWe created this note app to keep your sensitive informations private and secure without relying on external servers.\nYour data is yours alone.",
+        "ar": "يُعدّ تطبيق Note + أداة مثالية لحفظ أفكارك وملاحظاتك في تطبيق واحد.\nلقد أنشأنا تطبيق الملاحظات هذا للحفاظ على خصوصية معلوماتك الحساسة وحمايتها، دون الاعتماد على خوادم خارجية.\nبياناتك ملكك وحدك."
       },
       "tags": [
+        {
+          "en": "Productivity",
+          "ar": "إنتاجية"
+        },
         {
           "en": "Tools",
           "ar": "أدوات"
         }
       ],
-      "shots": [
-        "note/1796658164829.jpg",
-        "note/1796658178332.jpg",
-        "note/1796658201128.jpg",
-        "note/1796658216965.jpg"
-      ],
+      "shots": [],
       "plat": {
         "en": "Android",
         "ar": "أندرويد"
       },
       "req": {
-        "en": "Android 5.0 (SDK 21) or higher",
-        "ar": "أندرويد 5.0 (SDK 21) أو أحدث"
+        "en": "Android 6.0 (SDK 23) or higher",
+        "ar": "أندرويد 6.0 (SDK 23) أو أحدث"
       },
       "featured": true
     },
