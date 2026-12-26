@@ -1,9 +1,9 @@
 {
   "versionCode": 2,
-  "versionName": "1.0 compose",
-  "title": "New Update 🟢",
-  "message": "🔸 MinimalistPlus@hotmail.com\n🔸 هذا مجرد اختبار فقط.",
+  "versionName": "1.0 release",
+  "title": "New Release\nAvailable",
+  "message": "• notes, checklists and folders \n• filter mode with drag and drop\n• default screen with 2 languages \n• Data Encryption & Password backup \n\nABOUT THE APP : \n\nDon't assume. Don't hide confusion. Surface tradeoffs.\n\nBefore implementing:\n\nState your assumptions explicitly. If uncertain, ask.\n\nIf multiple interpretations exist, present them - don't pick silently.\n\nIf a simpler approach exists, say so. Push back when warranted.\n\nIf something is unclear, stop. Name what's confusing. Ask.\n\n2. Simplicity First\n\nMinimum code that solves the problem. Nothing speculative.\n\nNo features beyond what was asked.\n\nNo abstractions for single-use code.\n\nNo \"flexibility\" or \"configurability\" that wasn't requested.\n\nNo error handling for impossible scenarios.\n\nIf you write 200 lines and it could be 50, rewrite it.\n\nAsk yourself: \"Would a senior engineer say this is overcomplicated?\" If yes, simplify.\n\n3. Surgical Changes\n\nTouch only what you must. Clean up only your own mess.\n\nWhen editing existing code:\n\nDon't \"improve\" adjacent code, comments, or formatting.\n\nDon't refactor things that aren't broken.\n\nMatch existing style, even if you'd do it differently.\n\nIf you notice unrelated dead code, mention it - don't delete it.\n\nWhen your changes create orphans:\n\nRemove imports\/variables\/functions that YOUR changes made unused.\n\nDon't remove pre-existing dead code unless asked.\n\nThe test: Every changed line should trace directly to the user's request.\n\n4. Goal-Driven Execution\n\nDefine success criteria. Loop until verified.\n\nTransform tasks into verifiable goals:\n\n\"Add validation\" → \"Write tests for invalid inputs, then make them pass\"\n\n\"Fix the bug\" → \"Write a test that reproduces it, then make it pass\"\n\n\"Refactor X\" → \"Ensure tests pass before and after\"\n\nFor multi-step tasks, state a brief plan:\n\n1. [Step] → verify: [check] 2. [Step] → verify: [check] 3. [Step] → verify: [check] \n\nStrong success criteria let you loop independently. Weak criteria (\"make it work\") require constant clarification.\n\nThese guidelines are working if: fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.",
   "force": false,
   "icon": "download",
-  "updatedAt": 1798135094450
+  "updatedAt": 1798291258906
 }
